@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/banduscript/Titanutilities/refs/heads/main/main_lua"))()
